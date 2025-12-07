@@ -1,0 +1,122 @@
+:root {
+    --primary: #277672;
+    --dark: #333;
+    --light: #f4f4f4;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light);
+}
+
+.navbar {
+    background-color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.menu button {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+.menu button.active {
+    border-bottom: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.recetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px;
+    font-size: 1.1rem;
+    color: var(--dark);
+}
+
+.hidden {
+    display: none;
+}
+
+#detalle-view {
+    padding: 2rem;
+    background: var(--light);
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.regresar-btn {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.detalle-header {
+    display: flex;
+    gap: 20px;
+}
+
+.detalle-header img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.fav-btn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.fav-btn.es-favorito {
+    background-color: #ccc;
+    color: #333;
+}
